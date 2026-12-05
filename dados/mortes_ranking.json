@@ -1,12 +1,29 @@
 {
   "guild": "Diehard",
   "world": "Luminera",
-  "last_update": "2026-12-04 17:28:07",
-  "last_update_display": "04/12/2026 às 17:28",
+  "last_update": "2026-12-05 17:14:53",
+  "last_update_display": "05/12/2026 às 17:14",
   "total_members": 145,
   "rankings": {
     "yesterday": [],
     "7days": [
+      {
+        "name": "Firo Kavo",
+        "vocation": "Elite Knight",
+        "level": 751,
+        "is_extra": false,
+        "death_count": 1,
+        "deaths": [
+          {
+            "character": "Firo Kavo",
+            "time": "2026-11-30T21:41:24Z",
+            "level": 750,
+            "reason": "Died at Level 750 by mooh'tah warrior.",
+            "is_pk": false
+          }
+        ],
+        "rank": 1
+      },
       {
         "name": "Falaac Venon",
         "vocation": "Royal Paladin",
@@ -22,7 +39,7 @@
             "is_pk": false
           }
         ],
-        "rank": 1
+        "rank": 2
       },
       {
         "name": "Klnkor",
@@ -39,12 +56,12 @@
             "is_pk": false
           }
         ],
-        "rank": 2
+        "rank": 3
       },
       {
         "name": "Legolas Drachenreiter",
         "vocation": "Royal Paladin",
-        "level": 419,
+        "level": 420,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -56,12 +73,12 @@
             "is_pk": false
           }
         ],
-        "rank": 3
+        "rank": 4
       },
       {
         "name": "Ruckert",
         "vocation": "Royal Paladin",
-        "level": 376,
+        "level": 377,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -73,7 +90,7 @@
             "is_pk": false
           }
         ],
-        "rank": 4
+        "rank": 5
       },
       {
         "name": "Hali Man",
@@ -90,7 +107,7 @@
             "is_pk": false
           }
         ],
-        "rank": 5
+        "rank": 6
       },
       {
         "name": "Myss Fortunie",
@@ -107,7 +124,7 @@
             "is_pk": false
           }
         ],
-        "rank": 6
+        "rank": 7
       },
       {
         "name": "Spirit Matt",
@@ -124,7 +141,7 @@
             "is_pk": false
           }
         ],
-        "rank": 7
+        "rank": 8
       }
     ],
     "30days": [
@@ -241,8 +258,8 @@
       },
       {
         "name": "Spirit Elite",
-        "vocation": "Elite Knight",
-        "level": 533,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 5,
         "deaths": [
@@ -286,8 +303,8 @@
       },
       {
         "name": "Theophile Monk",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Exalted Monk",
+        "level": 632,
         "is_extra": true,
         "death_count": 5,
         "deaths": [
@@ -370,7 +387,7 @@
       {
         "name": "Ardercimex Dariciann",
         "vocation": "Elite Knight",
-        "level": 916,
+        "level": 917,
         "is_extra": false,
         "death_count": 3,
         "deaths": [
@@ -399,9 +416,33 @@
         "rank": 6
       },
       {
+        "name": "Firo Kavo",
+        "vocation": "Elite Knight",
+        "level": 751,
+        "is_extra": false,
+        "death_count": 2,
+        "deaths": [
+          {
+            "character": "Firo Kavo",
+            "time": "2026-11-30T21:41:24Z",
+            "level": 750,
+            "reason": "Died at Level 750 by mooh'tah warrior.",
+            "is_pk": false
+          },
+          {
+            "character": "Firo Kavo",
+            "time": "2026-11-14T18:07:28Z",
+            "level": 745,
+            "reason": "Died at Level 745 by venerable girtablilu.",
+            "is_pk": false
+          }
+        ],
+        "rank": 7
+      },
+      {
         "name": "Guma of Sabia",
         "vocation": "Elite Knight",
-        "level": 410,
+        "level": 411,
         "is_extra": false,
         "death_count": 2,
         "deaths": [
@@ -420,12 +461,12 @@
             "is_pk": false
           }
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "name": "Legolas Drachenreiter",
         "vocation": "Royal Paladin",
-        "level": 419,
+        "level": 420,
         "is_extra": false,
         "death_count": 2,
         "deaths": [
@@ -444,7 +485,7 @@
             "is_pk": false
           }
         ],
-        "rank": 8
+        "rank": 9
       },
       {
         "name": "Med Prudente",
@@ -468,12 +509,12 @@
             "is_pk": false
           }
         ],
-        "rank": 9
+        "rank": 10
       },
       {
         "name": "Kiziomiizio",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Master Sorcerer",
+        "level": 868,
         "is_extra": true,
         "death_count": 2,
         "deaths": [
@@ -489,23 +530,6 @@
             "time": "2026-11-08T20:28:32Z",
             "level": 852,
             "reason": "Died at Level 852 by grimeleech.",
-            "is_pk": false
-          }
-        ],
-        "rank": 10
-      },
-      {
-        "name": "Firo Kavo",
-        "vocation": "Elite Knight",
-        "level": 751,
-        "is_extra": false,
-        "death_count": 1,
-        "deaths": [
-          {
-            "character": "Firo Kavo",
-            "time": "2026-11-14T18:07:28Z",
-            "level": 745,
-            "reason": "Died at Level 745 by venerable girtablilu.",
             "is_pk": false
           }
         ],
@@ -529,23 +553,6 @@
         "rank": 12
       },
       {
-        "name": "Argonix Ragnar",
-        "vocation": "Elder Druid",
-        "level": 351,
-        "is_extra": false,
-        "death_count": 1,
-        "deaths": [
-          {
-            "character": "Argonix Ragnar",
-            "time": "2026-11-04T23:55:51Z",
-            "level": 308,
-            "reason": "Died at Level 308 by gazer spectre.",
-            "is_pk": false
-          }
-        ],
-        "rank": 13
-      },
-      {
         "name": "Falaac Venon",
         "vocation": "Royal Paladin",
         "level": 465,
@@ -560,7 +567,7 @@
             "is_pk": false
           }
         ],
-        "rank": 14
+        "rank": 13
       },
       {
         "name": "Klnkor",
@@ -577,12 +584,12 @@
             "is_pk": false
           }
         ],
-        "rank": 15
+        "rank": 14
       },
       {
         "name": "Knight Ruthless",
         "vocation": "Elite Knight",
-        "level": 260,
+        "level": 261,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -594,7 +601,7 @@
             "is_pk": false
           }
         ],
-        "rank": 16
+        "rank": 15
       },
       {
         "name": "Maclane max",
@@ -611,7 +618,7 @@
             "is_pk": false
           }
         ],
-        "rank": 17
+        "rank": 16
       },
       {
         "name": "Princess Larah",
@@ -628,12 +635,12 @@
             "is_pk": false
           }
         ],
-        "rank": 18
+        "rank": 17
       },
       {
         "name": "Ruckert",
         "vocation": "Royal Paladin",
-        "level": 376,
+        "level": 377,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -645,12 +652,12 @@
             "is_pk": false
           }
         ],
-        "rank": 19
+        "rank": 18
       },
       {
         "name": "Thador Rizzak",
         "vocation": "Elite Knight",
-        "level": 791,
+        "level": 793,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -662,7 +669,7 @@
             "is_pk": false
           }
         ],
-        "rank": 20
+        "rank": 19
       },
       {
         "name": "Elf Legolas",
@@ -679,12 +686,12 @@
             "is_pk": false
           }
         ],
-        "rank": 21
+        "rank": 20
       },
       {
         "name": "Farofa of Bacon",
-        "vocation": "Royal Paladin",
-        "level": 1135,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
@@ -696,24 +703,7 @@
             "is_pk": false
           }
         ],
-        "rank": 22
-      },
-      {
-        "name": "Frozudo",
-        "vocation": "",
-        "level": 0,
-        "is_extra": true,
-        "death_count": 1,
-        "deaths": [
-          {
-            "character": "Frozudo",
-            "time": "2026-11-04T13:11:20Z",
-            "level": 638,
-            "reason": "Died at Level 638 by poisoned raubritter.",
-            "is_pk": false
-          }
-        ],
-        "rank": 23
+        "rank": 21
       },
       {
         "name": "Hali Man",
@@ -730,12 +720,12 @@
             "is_pk": false
           }
         ],
-        "rank": 24
+        "rank": 22
       },
       {
         "name": "Mega Runa Cinco",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Elder Druid",
+        "level": 765,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
@@ -747,7 +737,7 @@
             "is_pk": false
           }
         ],
-        "rank": 25
+        "rank": 23
       },
       {
         "name": "Tadalai Lama",
@@ -764,7 +754,7 @@
             "is_pk": false
           }
         ],
-        "rank": 26
+        "rank": 24
       },
       {
         "name": "Thikage",
@@ -781,7 +771,7 @@
             "is_pk": false
           }
         ],
-        "rank": 27
+        "rank": 25
       },
       {
         "name": "Thionk",
@@ -798,12 +788,12 @@
             "is_pk": false
           }
         ],
-        "rank": 28
+        "rank": 26
       },
       {
         "name": "Utribull",
-        "vocation": "Elite Knight",
-        "level": 1128,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
@@ -815,7 +805,7 @@
             "is_pk": false
           }
         ],
-        "rank": 29
+        "rank": 27
       },
       {
         "name": "Vitorelli",
@@ -832,7 +822,7 @@
             "is_pk": false
           }
         ],
-        "rank": 30
+        "rank": 28
       }
     ],
     "alltime": [
@@ -841,7 +831,7 @@
         "vocation": "",
         "level": 0,
         "is_extra": true,
-        "death_count": 25,
+        "death_count": 23,
         "deaths": [
           {
             "character": "Spirit Matt",
@@ -991,7 +981,7 @@
         "vocation": "",
         "level": 0,
         "is_extra": true,
-        "death_count": 22,
+        "death_count": 21,
         "deaths": [
           {
             "character": "Myss Fortunie",
@@ -1137,121 +1127,6 @@
         "rank": 2
       },
       {
-        "name": "Theophile Monk",
-        "vocation": "",
-        "level": 0,
-        "is_extra": true,
-        "death_count": 15,
-        "deaths": [
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-19T03:07:27Z",
-            "level": 615,
-            "reason": "Died at Level 615 by norcferatu heartless.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-13T05:01:03Z",
-            "level": 613,
-            "reason": "Died at Level 613 by vampire bat.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-09T20:16:06Z",
-            "level": 610,
-            "reason": "Killed at Level 610 by Theophile Monk and gorger inferniarch.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-09T19:46:51Z",
-            "level": 611,
-            "reason": "Died at Level 611 by spellreaper inferniarch.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-07T16:31:16Z",
-            "level": 609,
-            "reason": "Died at Level 609 by deathling spellsinger.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-11-01T13:12:20Z",
-            "level": 603,
-            "reason": "Died at Level 603 by ogre ruffian.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-10-28T07:34:07Z",
-            "level": 600,
-            "reason": "Died at Level 600 by diremaw.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-10-18T16:18:17Z",
-            "level": 591,
-            "reason": "Died at Level 591 by juvenile bashmu.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-10-18T01:58:41Z",
-            "level": 591,
-            "reason": "Died at Level 591 by afflicted strider.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-10-16T14:38:46Z",
-            "level": 590,
-            "reason": "Died at Level 590 by deathling spellsinger.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-10-07T15:11:51Z",
-            "level": 583,
-            "reason": "Died at Level 583 by The Moonsnow Magnolia.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-09-29T05:05:32Z",
-            "level": 574,
-            "reason": "Died at Level 574 by hardened usurper warlock.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-09-15T04:38:16Z",
-            "level": 566,
-            "reason": "Died at Level 566 by ripper spectre.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-09-07T00:34:05Z",
-            "level": 555,
-            "reason": "Died at Level 555 by mega dragon.",
-            "is_pk": false
-          },
-          {
-            "character": "Theophile Monk",
-            "time": "2026-09-05T12:53:55Z",
-            "level": 552,
-            "reason": "Died at Level 552 by bashmu.",
-            "is_pk": false
-          }
-        ],
-        "rank": 3
-      },
-      {
         "name": "Tadalai Lama",
         "vocation": "",
         "level": 0,
@@ -1354,6 +1229,114 @@
             "time": "2026-09-06T11:05:20Z",
             "level": 644,
             "reason": "Died at Level 644 by reality reaver.",
+            "is_pk": false
+          }
+        ],
+        "rank": 3
+      },
+      {
+        "name": "Theophile Monk",
+        "vocation": "Exalted Monk",
+        "level": 632,
+        "is_extra": true,
+        "death_count": 14,
+        "deaths": [
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-19T03:07:27Z",
+            "level": 615,
+            "reason": "Died at Level 615 by norcferatu heartless.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-13T05:01:03Z",
+            "level": 613,
+            "reason": "Died at Level 613 by vampire bat.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-09T20:16:06Z",
+            "level": 610,
+            "reason": "Killed at Level 610 by Theophile Monk and gorger inferniarch.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-09T19:46:51Z",
+            "level": 611,
+            "reason": "Died at Level 611 by spellreaper inferniarch.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-07T16:31:16Z",
+            "level": 609,
+            "reason": "Died at Level 609 by deathling spellsinger.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-11-01T13:12:20Z",
+            "level": 603,
+            "reason": "Died at Level 603 by ogre ruffian.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-10-28T07:34:07Z",
+            "level": 600,
+            "reason": "Died at Level 600 by diremaw.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-10-18T16:18:17Z",
+            "level": 591,
+            "reason": "Died at Level 591 by juvenile bashmu.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-10-18T01:58:41Z",
+            "level": 591,
+            "reason": "Died at Level 591 by afflicted strider.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-10-16T14:38:46Z",
+            "level": 590,
+            "reason": "Died at Level 590 by deathling spellsinger.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-10-07T15:11:51Z",
+            "level": 583,
+            "reason": "Died at Level 583 by The Moonsnow Magnolia.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-09-29T05:05:32Z",
+            "level": 574,
+            "reason": "Died at Level 574 by hardened usurper warlock.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-09-15T04:38:16Z",
+            "level": 566,
+            "reason": "Died at Level 566 by ripper spectre.",
+            "is_pk": false
+          },
+          {
+            "character": "Theophile Monk",
+            "time": "2026-09-07T00:34:05Z",
+            "level": 555,
+            "reason": "Died at Level 555 by mega dragon.",
             "is_pk": false
           }
         ],
@@ -1552,7 +1535,7 @@
         "vocation": "Elite Knight",
         "level": 533,
         "is_extra": false,
-        "death_count": 10,
+        "death_count": 9,
         "deaths": [
           {
             "character": "Spirit Jigsaw",
@@ -1615,13 +1598,6 @@
             "time": "2026-09-07T23:19:40Z",
             "level": 475,
             "reason": "Died at Level 475 by ice.",
-            "is_pk": false
-          },
-          {
-            "character": "Spirit Jigsaw",
-            "time": "2026-09-05T16:13:38Z",
-            "level": 470,
-            "reason": "Died at Level 470 by lost berserker.",
             "is_pk": false
           }
         ],
@@ -1629,10 +1605,10 @@
       },
       {
         "name": "Spirit Elite",
-        "vocation": "Elite Knight",
-        "level": 533,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
-        "death_count": 10,
+        "death_count": 9,
         "deaths": [
           {
             "character": "Spirit Elite",
@@ -1695,13 +1671,6 @@
             "time": "2026-09-07T23:19:40Z",
             "level": 475,
             "reason": "Died at Level 475 by ice.",
-            "is_pk": false
-          },
-          {
-            "character": "Spirit Elite",
-            "time": "2026-09-05T16:13:38Z",
-            "level": 470,
-            "reason": "Died at Level 470 by lost berserker.",
             "is_pk": false
           }
         ],
@@ -1775,8 +1744,8 @@
       },
       {
         "name": "Kiziomiizio",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Master Sorcerer",
+        "level": 868,
         "is_extra": true,
         "death_count": 7,
         "deaths": [
@@ -1893,8 +1862,8 @@
       },
       {
         "name": "Maltz",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Master Sorcerer",
+        "level": 1259,
         "is_extra": true,
         "death_count": 6,
         "deaths": [
@@ -1946,7 +1915,7 @@
       {
         "name": "Ardercimex Dariciann",
         "vocation": "Elite Knight",
-        "level": 916,
+        "level": 917,
         "is_extra": false,
         "death_count": 5,
         "deaths": [
@@ -1991,7 +1960,7 @@
       {
         "name": "Hero Scary",
         "vocation": "Elder Druid",
-        "level": 250,
+        "level": 252,
         "is_extra": false,
         "death_count": 5,
         "deaths": [
@@ -2080,8 +2049,8 @@
       },
       {
         "name": "Mega Runa Cinco",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Elder Druid",
+        "level": 765,
         "is_extra": true,
         "death_count": 5,
         "deaths": [
@@ -2126,7 +2095,7 @@
       {
         "name": "Legolas Drachenreiter",
         "vocation": "Royal Paladin",
-        "level": 419,
+        "level": 420,
         "is_extra": false,
         "death_count": 4,
         "deaths": [
@@ -2201,8 +2170,8 @@
       },
       {
         "name": "Farofa of Bacon",
-        "vocation": "Royal Paladin",
-        "level": 1135,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 4,
         "deaths": [
@@ -2238,6 +2207,37 @@
         "rank": 19
       },
       {
+        "name": "Firo Kavo",
+        "vocation": "Elite Knight",
+        "level": 751,
+        "is_extra": false,
+        "death_count": 3,
+        "deaths": [
+          {
+            "character": "Firo Kavo",
+            "time": "2026-11-30T21:41:24Z",
+            "level": 750,
+            "reason": "Died at Level 750 by mooh'tah warrior.",
+            "is_pk": false
+          },
+          {
+            "character": "Firo Kavo",
+            "time": "2026-11-14T18:07:28Z",
+            "level": 745,
+            "reason": "Died at Level 745 by venerable girtablilu.",
+            "is_pk": false
+          },
+          {
+            "character": "Firo Kavo",
+            "time": "2026-09-06T21:46:38Z",
+            "level": 725,
+            "reason": "Died at Level 725 by bluebeak.",
+            "is_pk": false
+          }
+        ],
+        "rank": 20
+      },
+      {
         "name": "Shaman snake",
         "vocation": "Elder Druid",
         "level": 602,
@@ -2266,12 +2266,12 @@
             "is_pk": false
           }
         ],
-        "rank": 20
+        "rank": 21
       },
       {
         "name": "Argonix Ragnar",
         "vocation": "Elder Druid",
-        "level": 351,
+        "level": 352,
         "is_extra": false,
         "death_count": 3,
         "deaths": [
@@ -2297,12 +2297,12 @@
             "is_pk": false
           }
         ],
-        "rank": 21
+        "rank": 22
       },
       {
         "name": "Guma of Sabia",
         "vocation": "Elite Knight",
-        "level": 410,
+        "level": 411,
         "is_extra": false,
         "death_count": 3,
         "deaths": [
@@ -2328,7 +2328,7 @@
             "is_pk": false
           }
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "name": "Wehr",
@@ -2356,37 +2356,6 @@
             "time": "2026-09-13T06:23:25Z",
             "level": 365,
             "reason": "Died at Level 365 by cunning werepanther.",
-            "is_pk": false
-          }
-        ],
-        "rank": 23
-      },
-      {
-        "name": "Pani Kartofel",
-        "vocation": "",
-        "level": 0,
-        "is_extra": true,
-        "death_count": 3,
-        "deaths": [
-          {
-            "character": "Pani Kartofel",
-            "time": "2026-10-15T21:27:29Z",
-            "level": 869,
-            "reason": "Died at Level 869 by breach brood.",
-            "is_pk": false
-          },
-          {
-            "character": "Pani Kartofel",
-            "time": "2026-10-11T12:29:44Z",
-            "level": 866,
-            "reason": "Died at Level 866 by retching horror.",
-            "is_pk": false
-          },
-          {
-            "character": "Pani Kartofel",
-            "time": "2026-09-05T14:39:29Z",
-            "level": 840,
-            "reason": "Died at Level 840 by norcferatu heartless.",
             "is_pk": false
           }
         ],
@@ -2424,30 +2393,6 @@
         "rank": 25
       },
       {
-        "name": "Firo Kavo",
-        "vocation": "Elite Knight",
-        "level": 751,
-        "is_extra": false,
-        "death_count": 2,
-        "deaths": [
-          {
-            "character": "Firo Kavo",
-            "time": "2026-11-14T18:07:28Z",
-            "level": 745,
-            "reason": "Died at Level 745 by venerable girtablilu.",
-            "is_pk": false
-          },
-          {
-            "character": "Firo Kavo",
-            "time": "2026-09-06T21:46:38Z",
-            "level": 725,
-            "reason": "Died at Level 725 by bluebeak.",
-            "is_pk": false
-          }
-        ],
-        "rank": 26
-      },
-      {
         "name": "Dundie Award",
         "vocation": "Knight",
         "level": 477,
@@ -2469,7 +2414,7 @@
             "is_pk": false
           }
         ],
-        "rank": 27
+        "rank": 26
       },
       {
         "name": "Falaac Venon",
@@ -2493,7 +2438,7 @@
             "is_pk": false
           }
         ],
-        "rank": 28
+        "rank": 27
       },
       {
         "name": "Maclane max",
@@ -2517,7 +2462,7 @@
             "is_pk": false
           }
         ],
-        "rank": 29
+        "rank": 28
       },
       {
         "name": "Parde Ases",
@@ -2541,7 +2486,7 @@
             "is_pk": false
           }
         ],
-        "rank": 30
+        "rank": 29
       },
       {
         "name": "Frozudo",
@@ -2565,7 +2510,7 @@
             "is_pk": false
           }
         ],
-        "rank": 31
+        "rank": 30
       },
       {
         "name": "Nery Blackgold",
@@ -2589,12 +2534,12 @@
             "is_pk": false
           }
         ],
-        "rank": 32
+        "rank": 31
       },
       {
         "name": "Niko Fredericci",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Elite Knight",
+        "level": 950,
         "is_extra": true,
         "death_count": 2,
         "deaths": [
@@ -2610,6 +2555,30 @@
             "time": "2026-09-24T22:55:43Z",
             "level": 912,
             "reason": "Died at Level 912 by grimeleech.",
+            "is_pk": false
+          }
+        ],
+        "rank": 32
+      },
+      {
+        "name": "Pani Kartofel",
+        "vocation": "Elite Knight",
+        "level": 907,
+        "is_extra": true,
+        "death_count": 2,
+        "deaths": [
+          {
+            "character": "Pani Kartofel",
+            "time": "2026-10-15T21:27:29Z",
+            "level": 869,
+            "reason": "Died at Level 869 by breach brood.",
+            "is_pk": false
+          },
+          {
+            "character": "Pani Kartofel",
+            "time": "2026-10-11T12:29:44Z",
+            "level": 866,
+            "reason": "Died at Level 866 by retching horror.",
             "is_pk": false
           }
         ],
@@ -2744,7 +2713,7 @@
       {
         "name": "Knight Ruthless",
         "vocation": "Elite Knight",
-        "level": 260,
+        "level": 261,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -2778,7 +2747,7 @@
       {
         "name": "Ruckert",
         "vocation": "Royal Paladin",
-        "level": 376,
+        "level": 377,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -2795,7 +2764,7 @@
       {
         "name": "Thador Rizzak",
         "vocation": "Elite Knight",
-        "level": 791,
+        "level": 793,
         "is_extra": false,
         "death_count": 1,
         "deaths": [
@@ -2845,8 +2814,8 @@
       },
       {
         "name": "Renanzhyn",
-        "vocation": "Elite Knight",
-        "level": 1126,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
@@ -2913,8 +2882,8 @@
       },
       {
         "name": "Utribull",
-        "vocation": "Elite Knight",
-        "level": 1128,
+        "vocation": "",
+        "level": 0,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
@@ -2930,8 +2899,8 @@
       },
       {
         "name": "Wasted Thyme",
-        "vocation": "",
-        "level": 0,
+        "vocation": "Royal Paladin",
+        "level": 849,
         "is_extra": true,
         "death_count": 1,
         "deaths": [
