@@ -1,38 +1,630 @@
 {
   "guild": "Diehard",
   "world": "Luminera",
-  "last_update": "2026-12-15 04:50:52",
-  "last_update_display": "15/12/2026 às 04:50",
-  "total_members": 0,
+  "last_update": "2026-12-16 02:40:16",
+  "last_update_display": "16/12/2026 às 02:40",
+  "total_members": 148,
   "rankings": {
     "yesterday": [
       {
         "rank": 1,
+        "name": "Homem Barbaro",
+        "vocation": "Elite Knight",
+        "level": 1182,
+        "points": 50711908,
+        "is_extra": false
+      },
+      {
+        "rank": 2,
+        "name": "Ardercimex Dariciann",
+        "vocation": "Elite Knight",
+        "level": 922,
+        "points": 41702141,
+        "is_extra": false
+      },
+      {
+        "rank": 3,
+        "name": "Thador Rizzak",
+        "vocation": "Elite Knight",
+        "level": 803,
+        "points": 35602379,
+        "is_extra": false
+      },
+      {
+        "rank": 4,
+        "name": "Domto",
+        "vocation": "Royal Paladin",
+        "level": 556,
+        "points": 25070317,
+        "is_extra": false
+      },
+      {
+        "rank": 5,
+        "name": "Argonix Meliodas",
+        "vocation": "Elite Knight",
+        "level": 381,
+        "points": 18175109,
+        "is_extra": false
+      },
+      {
+        "rank": 6,
         "name": "Spirit Jigsaw",
         "vocation": "Elite Knight",
-        "level": 540,
-        "points": 3195053,
-        "is_extra": true
+        "level": 541,
+        "points": 15586600,
+        "is_extra": false
+      },
+      {
+        "rank": 7,
+        "name": "Zerker Toys",
+        "vocation": "Elite Knight",
+        "level": 382,
+        "points": 15545849,
+        "is_extra": false
+      },
+      {
+        "rank": 8,
+        "name": "Roger Bass",
+        "vocation": "Elite Knight",
+        "level": 695,
+        "points": 10601769,
+        "is_extra": false
+      },
+      {
+        "rank": 9,
+        "name": "Ruckert",
+        "vocation": "Royal Paladin",
+        "level": 382,
+        "points": 7600873,
+        "is_extra": false
+      },
+      {
+        "rank": 10,
+        "name": "Homem Barbaridade",
+        "vocation": "Royal Paladin",
+        "level": 417,
+        "points": 6423431,
+        "is_extra": false
+      },
+      {
+        "rank": 11,
+        "name": "Legolas Drachenreiter",
+        "vocation": "Royal Paladin",
+        "level": 424,
+        "points": 6303928,
+        "is_extra": false
+      },
+      {
+        "rank": 12,
+        "name": "Ted Neon",
+        "vocation": "Elite Knight",
+        "level": 558,
+        "points": 5563280,
+        "is_extra": false
+      },
+      {
+        "rank": 13,
+        "name": "Argonix Ragnar",
+        "vocation": "Elder Druid",
+        "level": 360,
+        "points": 4974750,
+        "is_extra": false
+      },
+      {
+        "rank": 14,
+        "name": "Falaac Venon",
+        "vocation": "Royal Paladin",
+        "level": 469,
+        "points": 4837762,
+        "is_extra": false
+      },
+      {
+        "rank": 15,
+        "name": "Cona Larrsonti",
+        "vocation": "Elite Knight",
+        "level": 716,
+        "points": 58380,
+        "is_extra": false
+      },
+      {
+        "rank": 16,
+        "name": "Bourkey",
+        "vocation": "Elite Knight",
+        "level": 436,
+        "points": 1681,
+        "is_extra": false
+      },
+      {
+        "rank": 17,
+        "name": "Kinkor",
+        "vocation": "Royal Paladin",
+        "level": 377,
+        "points": 37,
+        "is_extra": false
       }
     ],
     "7days": [
       {
         "rank": 1,
+        "name": "Homem Barbaro",
+        "vocation": "Elite Knight",
+        "level": 1182,
+        "points": 224585727,
+        "is_extra": false
+      },
+      {
+        "rank": 2,
+        "name": "Thador Rizzak",
+        "vocation": "Elite Knight",
+        "level": 803,
+        "points": 192722459,
+        "is_extra": false
+      },
+      {
+        "rank": 3,
+        "name": "Ardercimex Dariciann",
+        "vocation": "Elite Knight",
+        "level": 922,
+        "points": 184773865,
+        "is_extra": false
+      },
+      {
+        "rank": 4,
+        "name": "Zerker Toys",
+        "vocation": "Elite Knight",
+        "level": 382,
+        "points": 97705454,
+        "is_extra": false
+      },
+      {
+        "rank": 5,
+        "name": "Argonix Meliodas",
+        "vocation": "Elite Knight",
+        "level": 381,
+        "points": 78529866,
+        "is_extra": false
+      },
+      {
+        "rank": 6,
         "name": "Spirit Jigsaw",
         "vocation": "Elite Knight",
-        "level": 540,
-        "points": 53871072,
-        "is_extra": true
+        "level": 541,
+        "points": 65818170,
+        "is_extra": false
+      },
+      {
+        "rank": 7,
+        "name": "Roger Bass",
+        "vocation": "Elite Knight",
+        "level": 695,
+        "points": 62743336,
+        "is_extra": false
+      },
+      {
+        "rank": 8,
+        "name": "Domto",
+        "vocation": "Royal Paladin",
+        "level": 556,
+        "points": 37388273,
+        "is_extra": false
+      },
+      {
+        "rank": 9,
+        "name": "Guma of Sabia",
+        "vocation": "Elite Knight",
+        "level": 416,
+        "points": 33916780,
+        "is_extra": false
+      },
+      {
+        "rank": 10,
+        "name": "Ruckert",
+        "vocation": "Royal Paladin",
+        "level": 382,
+        "points": 28056092,
+        "is_extra": false
+      },
+      {
+        "rank": 11,
+        "name": "Argonix Ragnar",
+        "vocation": "Elder Druid",
+        "level": 360,
+        "points": 27930764,
+        "is_extra": false
+      },
+      {
+        "rank": 12,
+        "name": "Firo Kavo",
+        "vocation": "Elite Knight",
+        "level": 754,
+        "points": 27856867,
+        "is_extra": false
+      },
+      {
+        "rank": 13,
+        "name": "Legolas Drachenreiter",
+        "vocation": "Royal Paladin",
+        "level": 424,
+        "points": 26911766,
+        "is_extra": false
+      },
+      {
+        "rank": 14,
+        "name": "Ted Neon",
+        "vocation": "Elite Knight",
+        "level": 558,
+        "points": 22759116,
+        "is_extra": false
+      },
+      {
+        "rank": 15,
+        "name": "Falaac Venon",
+        "vocation": "Royal Paladin",
+        "level": 469,
+        "points": 19970231,
+        "is_extra": false
+      },
+      {
+        "rank": 16,
+        "name": "Homem Barbaridade",
+        "vocation": "Royal Paladin",
+        "level": 417,
+        "points": 16439801,
+        "is_extra": false
+      },
+      {
+        "rank": 17,
+        "name": "Kinkor",
+        "vocation": "Royal Paladin",
+        "level": 377,
+        "points": 6976449,
+        "is_extra": false
+      },
+      {
+        "rank": 18,
+        "name": "Hero Scary",
+        "vocation": "Elder Druid",
+        "level": 256,
+        "points": 6591497,
+        "is_extra": false
+      },
+      {
+        "rank": 19,
+        "name": "Cona Larrsonti",
+        "vocation": "Elite Knight",
+        "level": 716,
+        "points": 3795280,
+        "is_extra": false
+      },
+      {
+        "rank": 20,
+        "name": "Davi Off Dragon",
+        "vocation": "Master Sorcerer",
+        "level": 595,
+        "points": 2901585,
+        "is_extra": false
+      },
+      {
+        "rank": 21,
+        "name": "Parde Ases",
+        "vocation": "Elder Druid",
+        "level": 265,
+        "points": 2227606,
+        "is_extra": false
+      },
+      {
+        "rank": 22,
+        "name": "Bourkey",
+        "vocation": "Elite Knight",
+        "level": 436,
+        "points": 873096,
+        "is_extra": false
+      },
+      {
+        "rank": 23,
+        "name": "Wehr",
+        "vocation": "Elite Knight",
+        "level": 381,
+        "points": 710275,
+        "is_extra": false
+      },
+      {
+        "rank": 24,
+        "name": "Khurlan",
+        "vocation": "Royal Paladin",
+        "level": 323,
+        "points": 644065,
+        "is_extra": false
       }
     ],
     "30days": [
       {
         "rank": 1,
+        "name": "Homem Barbaro",
+        "vocation": "Elite Knight",
+        "level": 1182,
+        "points": 1037045556,
+        "is_extra": false
+      },
+      {
+        "rank": 2,
+        "name": "Thador Rizzak",
+        "vocation": "Elite Knight",
+        "level": 803,
+        "points": 826274446,
+        "is_extra": false
+      },
+      {
+        "rank": 3,
+        "name": "Ardercimex Dariciann",
+        "vocation": "Elite Knight",
+        "level": 922,
+        "points": 638571477,
+        "is_extra": false
+      },
+      {
+        "rank": 4,
+        "name": "Zerker Toys",
+        "vocation": "Elite Knight",
+        "level": 382,
+        "points": 385478175,
+        "is_extra": false
+      },
+      {
+        "rank": 5,
         "name": "Spirit Jigsaw",
         "vocation": "Elite Knight",
-        "level": 540,
-        "points": 321934841,
-        "is_extra": true
+        "level": 541,
+        "points": 332747814,
+        "is_extra": false
+      },
+      {
+        "rank": 6,
+        "name": "Roger Bass",
+        "vocation": "Elite Knight",
+        "level": 695,
+        "points": 302481372,
+        "is_extra": false
+      },
+      {
+        "rank": 7,
+        "name": "Firo Kavo",
+        "vocation": "Elite Knight",
+        "level": 754,
+        "points": 287146456,
+        "is_extra": false
+      },
+      {
+        "rank": 8,
+        "name": "Argonix Ragnar",
+        "vocation": "Elder Druid",
+        "level": 360,
+        "points": 213994921,
+        "is_extra": false
+      },
+      {
+        "rank": 9,
+        "name": "Argonix Meliodas",
+        "vocation": "Elite Knight",
+        "level": 381,
+        "points": 207796697,
+        "is_extra": false
+      },
+      {
+        "rank": 10,
+        "name": "Guma of Sabia",
+        "vocation": "Elite Knight",
+        "level": 416,
+        "points": 158987829,
+        "is_extra": false
+      },
+      {
+        "rank": 11,
+        "name": "Legolas Drachenreiter",
+        "vocation": "Royal Paladin",
+        "level": 424,
+        "points": 142918260,
+        "is_extra": false
+      },
+      {
+        "rank": 12,
+        "name": "Domto",
+        "vocation": "Royal Paladin",
+        "level": 556,
+        "points": 133227008,
+        "is_extra": false
+      },
+      {
+        "rank": 13,
+        "name": "Koznight",
+        "vocation": "Elite Knight",
+        "level": 630,
+        "points": 131930709,
+        "is_extra": false
+      },
+      {
+        "rank": 14,
+        "name": "Falaac Venon",
+        "vocation": "Royal Paladin",
+        "level": 469,
+        "points": 118859789,
+        "is_extra": false
+      },
+      {
+        "rank": 15,
+        "name": "Ruckert",
+        "vocation": "Royal Paladin",
+        "level": 382,
+        "points": 109735077,
+        "is_extra": false
+      },
+      {
+        "rank": 16,
+        "name": "Shaman snake",
+        "vocation": "Elder Druid",
+        "level": 602,
+        "points": 86410162,
+        "is_extra": false
+      },
+      {
+        "rank": 17,
+        "name": "Kinkor",
+        "vocation": "Royal Paladin",
+        "level": 377,
+        "points": 74290504,
+        "is_extra": false
+      },
+      {
+        "rank": 18,
+        "name": "Homem Barbaridade",
+        "vocation": "Royal Paladin",
+        "level": 417,
+        "points": 68408094,
+        "is_extra": false
+      },
+      {
+        "rank": 19,
+        "name": "Bourkey",
+        "vocation": "Elite Knight",
+        "level": 436,
+        "points": 39467203,
+        "is_extra": false
+      },
+      {
+        "rank": 20,
+        "name": "Wehr",
+        "vocation": "Elite Knight",
+        "level": 381,
+        "points": 35700739,
+        "is_extra": false
+      },
+      {
+        "rank": 21,
+        "name": "Parde Ases",
+        "vocation": "Elder Druid",
+        "level": 265,
+        "points": 34733909,
+        "is_extra": false
+      },
+      {
+        "rank": 22,
+        "name": "Ted Neon",
+        "vocation": "Elite Knight",
+        "level": 558,
+        "points": 30653667,
+        "is_extra": false
+      },
+      {
+        "rank": 23,
+        "name": "Khurlan",
+        "vocation": "Royal Paladin",
+        "level": 323,
+        "points": 29472895,
+        "is_extra": false
+      },
+      {
+        "rank": 24,
+        "name": "Davi Off Dragon",
+        "vocation": "Master Sorcerer",
+        "level": 595,
+        "points": 29433437,
+        "is_extra": false
+      },
+      {
+        "rank": 25,
+        "name": "Cona Larrsonti",
+        "vocation": "Elite Knight",
+        "level": 716,
+        "points": 27667605,
+        "is_extra": false
+      },
+      {
+        "rank": 26,
+        "name": "Hero Scary",
+        "vocation": "Elder Druid",
+        "level": 256,
+        "points": 23442442,
+        "is_extra": false
+      },
+      {
+        "rank": 27,
+        "name": "Viollent monsterstar",
+        "vocation": "Royal Paladin",
+        "level": 542,
+        "points": 13298472,
+        "is_extra": false
+      },
+      {
+        "rank": 28,
+        "name": "Belmon Mu",
+        "vocation": "Knight",
+        "level": 482,
+        "points": 11701269,
+        "is_extra": false
+      },
+      {
+        "rank": 29,
+        "name": "Med Prudente",
+        "vocation": "Royal Paladin",
+        "level": 303,
+        "points": 11308064,
+        "is_extra": false
+      },
+      {
+        "rank": 30,
+        "name": "Neiikz",
+        "vocation": "Elite Knight",
+        "level": 527,
+        "points": 8047800,
+        "is_extra": false
+      },
+      {
+        "rank": 31,
+        "name": "Dagon Dargo",
+        "vocation": "Master Sorcerer",
+        "level": 218,
+        "points": 5160000,
+        "is_extra": false
+      },
+      {
+        "rank": 32,
+        "name": "Gavinha",
+        "vocation": "Elder Druid",
+        "level": 238,
+        "points": 4255214,
+        "is_extra": false
+      },
+      {
+        "rank": 33,
+        "name": "Sendomus",
+        "vocation": "Knight",
+        "level": 313,
+        "points": 2808615,
+        "is_extra": false
+      },
+      {
+        "rank": 34,
+        "name": "Kyors Healer",
+        "vocation": "Druid",
+        "level": 274,
+        "points": 2478531,
+        "is_extra": false
+      },
+      {
+        "rank": 35,
+        "name": "Comando Druid",
+        "vocation": "Elder Druid",
+        "level": 473,
+        "points": 294,
+        "is_extra": false
+      },
+      {
+        "rank": 36,
+        "name": "Alice Thir",
+        "vocation": "Knight",
+        "level": 350,
+        "points": 87,
+        "is_extra": false
       }
     ]
   }
